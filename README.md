@@ -91,7 +91,7 @@ The system will include a cross-platform mobile application, a web-based admin d
 
 ## Development Roadmap
 
-- [ ] Step 1 — Planning and Project Setup
+- [x] Step 1 — Planning and Project Setup
 - [ ] Step 2 — Database Design
 - [ ] Step 3 — Backend Development
 - [ ] Step 4 — Admin Panel Development
@@ -103,6 +103,32 @@ The system will include a cross-platform mobile application, a web-based admin d
 ## Project Status
 
 Currently under development.
+
+### Completed Milestone
+
+- Project planning and requirements
+- Mobile application UI wireframe
+- Admin panel UI wireframe
+- Git and GitHub repository setup
+- React Native and Expo environment setup
+- React, Vite and TypeScript environment setup
+- Node.js and Express backend setup
+- Initial browser and iPhone testing
+- Backend API health check
+- Dependency security audit review
+
+### Known Security Issues
+
+- Mobile app: 3 moderate dependency vulnerabilities.
+- Backend: 2 moderate development dependency vulnerabilities.
+- Admin panel: 0 reported vulnerabilities.
+- Backend production dependencies: 0 reported vulnerabilities.
+
+Security issues will be reviewed again before production deployment.
+
+### Next Milestone
+
+Step 2 — Database Design
 
 ## Disclaimer
 
