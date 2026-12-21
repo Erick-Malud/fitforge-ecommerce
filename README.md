@@ -92,7 +92,7 @@ The system will include a cross-platform mobile application, a web-based admin d
 ## Development Roadmap
 
 - [x] Step 1 — Planning and Project Setup
-- [ ] Step 2 — Database Design
+- [x] Step 2 — Database Design
 - [ ] Step 3 — Backend Development
 - [ ] Step 4 — Admin Panel Development
 - [ ] Step 5 — Mobile Application Development
@@ -100,9 +100,55 @@ The system will include a cross-platform mobile application, a web-based admin d
 - [ ] Step 7 — System Testing
 - [ ] Step 8 — Portfolio Preparation
 
+## Database Development
+
+The FitForge relational database has been designed,
+implemented, and tested using MariaDB.
+
+### Database Overview
+
+| Component | Total |
+|---|---:|
+| Database Tables | 15 |
+| Primary Keys | 15 |
+| Foreign Keys | 17 |
+| Unique Constraints | 9 |
+| CHECK Constraints | 15 |
+| Database Indexes | 43 |
+| Sample Data Records | 311 |
+| Database Verification Checks | 66 |
+| Passed Checks | 66 |
+| Unresolved Failures | 0 |
+
+### Database Documentation
+
+- [Database Requirements](documentation/database-requirements.md)
+- [Database Dictionary](documentation/database-dictionary.md)
+- [Entity Relationship Diagram](documentation/database-erd.md)
+- [Database Constraints](documentation/database-constraints.md)
+- [Database Testing Report](documentation/database-testing-report.md)
+
+### Database Scripts
+
+- [Database Schema](database/schema.sql)
+- [Sample Data](database/seed.sql)
+- [Database Validation](database/validation.sql)
+- [Constraint Tests](database/constraint-tests.sql)
+- [Transaction Tests](database/transaction-tests.sql)
+- [Security Tests](database/security-tests.sql)
+
+The database passed all 66 planned verification checks
+in the local development environment.
+
+Application-level security, concurrent operations,
+and API integration will be tested during backend
+development.
+
 ## Project Status
 
-Currently under development.
+Database development and validation completed.
+
+The next development phase is Backend API Development.
 
 ### Completed Milestone
 
