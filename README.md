@@ -144,6 +144,92 @@ Application-level security, concurrent operations,
 and API integration will be tested during backend
 development.
 
+## Backend Authentication
+
+The FitForge backend implements a layered authentication
+and authorization system using Node.js, Express.js,
+MariaDB, bcrypt and JSON Web Tokens.
+
+### Implemented Features
+
+- Customer registration
+- Customer and administrator login
+- Bcrypt password hashing
+- JWT access token generation and verification
+- Authentication middleware
+- Role-based access control (RBAC)
+- Registration and login rate limiting
+- Account status validation
+- Protected user profile endpoint
+- Secure local administrator setup
+- Centralized API error handling
+
+### Authentication API Endpoints
+
+| Method | Endpoint | Access |
+|---|---|---|
+| POST | `/api/auth/register` | Public |
+| POST | `/api/auth/login` | Public |
+| GET | `/api/auth/me` | Authenticated |
+| GET | `/api/auth/admin-check` | Admin only |
+
+### Authentication Testing
+
+| Test Suite | Passed |
+|---|---:|
+| Password Utility | 9/9 |
+| JWT Utility | 10/10 |
+| User Repository | 8/8 |
+| Authentication Service | 13/13 |
+| Registration API | 12/12 |
+| Login API | 14/14 |
+| Authentication Middleware | 12/12 |
+| Role-Based Authorization | 12/12 |
+| Authentication Integration | 8/8 |
+| **Total** | **98/98** |
+
+Administrator verification: **5/5 PASS**
+
+### Running Backend Tests
+
+From the project root:
+
+```bash
+cd backend
+npm run db:check
+npm run auth:test
+```
+
+### Local Administrator Setup
+
+```bash
+npm run auth:admin-setup
+```
+
+To verify an already configured administrator:
+
+```bash
+npm run auth:admin-check
+```
+
+Passwords are entered interactively and must not be
+stored in source code or committed to Git.
+
+### Security Audit
+
+- Production dependencies: 0 vulnerabilities reported
+- Development dependencies: 2 moderate findings remain open
+- Environment secrets: excluded from Git tracking
+
+The current implementation is intended for local portfolio
+development rather than production deployment.
+
+### Authentication Documentation
+
+- [Authentication API Documentation](documentation/authentication-api.md)
+- [Authentication Testing Report](documentation/authentication-testing-report.md)
+
+
 ## Project Status
 
 Database development and validation completed.

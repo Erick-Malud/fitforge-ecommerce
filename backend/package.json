@@ -1,20 +1,36 @@
 {
   "name": "backend",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js",
-    "dev": "nodemon server.js"
+    "dev": "nodemon server.js",
+    "db:check": "node scripts/check-db.js",
+    "auth:password-check": "node scripts/check-password.js",
+    "auth:jwt-check": "node scripts/check-jwt.js",
+    "auth:repository-check": "node scripts/check-user-repository.js",
+    "auth:service-check": "node scripts/check-auth-service.js",
+    "auth:registration-check": "node scripts/check-registration-api.js",
+    "auth:login-check": "node scripts/check-login-api.js",
+    "auth:middleware-check": "node scripts/check-auth-middleware.js",
+    "auth:role-check": "node scripts/check-role-authorization.js",
+    "auth:admin-setup": "node scripts/admin-account.js setup",
+    "auth:admin-check": "node scripts/admin-account.js check",
+    "auth:integration-check": "node scripts/check-auth-integration.js",
+    "auth:test": "npm run auth:password-check && npm run auth:jwt-check && npm run auth:repository-check && npm run auth:service-check && npm run auth:registration-check && npm run auth:login-check && npm run auth:middleware-check && npm run auth:role-check && npm run auth:integration-check"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "description": "",
   "dependencies": {
+    "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "jsonwebtoken": "^9.0.3",
     "mysql2": "^3.26.6"
   },
   "devDependencies": {
